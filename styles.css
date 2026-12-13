@@ -1,0 +1,67 @@
+
+/* Basic styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Tablet screen */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 40%;
+    }
+
+}
+
+/* Mobile screen */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+}

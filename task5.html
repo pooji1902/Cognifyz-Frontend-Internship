@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 5 - API Integration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .post {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>API Integration</h1>
+
+    <p>Fetching posts from JSONPlaceholder API.</p>
+
+    <button onclick="getPosts()">Load Posts</button>
+
+    <div id="posts">
+        <p>Click the button to load posts.</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
